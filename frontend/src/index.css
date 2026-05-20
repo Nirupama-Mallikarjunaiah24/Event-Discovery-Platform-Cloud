@@ -1,0 +1,172 @@
+/* ===============================
+   Tailwind Setup
+   =============================== */
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* ===============================
+   Base Styles
+   =============================== */
+html, body {
+  @apply bg-white text-gray-900 font-sans min-h-screen;
+}
+
+body {
+  @apply flex flex-col;
+}
+
+/* Container for main content */
+.page {
+  @apply flex flex-col min-h-screen bg-white;
+}
+
+/* ===============================
+   Navbar
+   =============================== */
+.navbar {
+  @apply w-full bg-black text-white shadow-md;
+}
+
+.navbar-content {
+  @apply max-w-7xl mx-auto flex items-center justify-between px-4 py-3;
+}
+
+.navbar-title {
+  @apply text-lg font-semibold tracking-wide;
+}
+
+.navbar-links {
+  @apply flex items-center gap-6 text-sm;
+}
+
+.navbar-link {
+  @apply text-gray-200 hover:text-white transition-colors duration-150;
+}
+
+/* Mobile menu (optional if you implement collapse) */
+.navbar-menu {
+  @apply flex flex-col gap-2 mt-3 border-t border-gray-700 pt-2;
+}
+
+/* ===============================
+   Page Headers
+   =============================== */
+.page-bar {
+  @apply bg-black text-white py-3 text-center text-xl font-semibold tracking-wide shadow-sm;
+}
+
+/* ===============================
+   Search Page Layout
+   =============================== */
+.search-container {
+  @apply max-w-7xl mx-auto px-4 py-6 space-y-6;
+}
+
+.search-grid {
+  @apply grid grid-cols-1 md:grid-cols-12 gap-3;
+}
+
+.search-label {
+  @apply block text-xs font-medium text-gray-800 mb-1;
+}
+
+.search-input {
+  @apply w-full border border-gray-600 rounded-lg px-3 py-2 h-10 
+         bg-gray-800 text-white placeholder-gray-400 text-sm
+         focus:outline-none focus:ring-2 focus:ring-gray-400 focus:border-gray-400;
+}
+
+
+.search-error {
+  @apply mt-1 text-xs text-red-600;
+}
+
+/* ===============================
+   Buttons
+   =============================== */
+.btn {
+  @apply inline-flex items-center justify-center rounded-lg px-4 py-2 font-medium transition-colors;
+}
+
+.btn-black {
+  @apply bg-black text-white hover:bg-gray-900;
+}
+
+.btn-gray {
+  @apply bg-gray-100 text-gray-800 hover:bg-gray-200;
+}
+
+.btn-outline {
+  @apply border border-gray-400 text-gray-800 hover:bg-gray-100;
+}
+
+/* ===============================
+   Cards (Event / Venue / Artist)
+   =============================== */
+.card {
+  @apply bg-white border border-gray-200 rounded-xl shadow-sm hover:shadow-md transition-shadow;
+}
+
+.card-header {
+  @apply p-3 border-b border-gray-200 font-semibold text-gray-900;
+}
+
+.card-body {
+  @apply p-4 text-sm text-gray-700 leading-relaxed;
+}
+
+/* ===============================
+   Tabs
+   =============================== */
+.tabs {
+  @apply flex items-center gap-2 mt-4 border-b border-gray-200;
+}
+
+.tabs button {
+  @apply px-4 py-2 text-sm font-medium text-gray-700 border-b-2 border-transparent hover:text-black hover:border-gray-300 transition-colors;
+}
+
+.tabs button.active {
+  @apply text-black border-black;
+}
+
+/* ===============================
+   Info Labels / Pills
+   =============================== */
+.label {
+  @apply block font-semibold text-gray-800 mb-1;
+}
+
+.pill {
+  @apply inline-block rounded-full px-2 py-0.5 text-xs font-semibold text-white bg-black capitalize;
+}
+
+/* ===============================
+   Images / Media
+   =============================== */
+.seatmap {
+  @apply w-full rounded-lg border border-gray-200 shadow-sm;
+}
+
+.seatmap.fallback {
+  @apply bg-gray-100 aspect-video flex items-center justify-center text-gray-500 text-sm italic;
+}
+
+/* ===============================
+   Favorites Page
+   =============================== */
+.fav-grid {
+  @apply grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6;
+}
+
+.fav-empty {
+  @apply text-center py-16 text-gray-500;
+}
+
+/* ===============================
+   Footer / Misc
+   =============================== */
+.footer {
+  @apply mt-auto bg-black text-white py-4 text-center text-sm;
+}

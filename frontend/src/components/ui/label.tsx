@@ -1,0 +1,1 @@
+export function Label({ children, htmlFor }: { children: any; htmlFor?: string }) { return <label htmlFor={htmlFor} className="mb-1 block text-xs uppercase tracking-wide text-white/70">{children}</label>; }
